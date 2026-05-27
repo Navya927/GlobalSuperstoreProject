@@ -1,0 +1,13 @@
+1. Technology category generated high sales.
+
+2. Some orders produced negative profit.
+
+3. Sales and profit show positive correlation.
+
+4. Office Supplies category contains many orders.
+
+5. Dataset initially contained missing values and duplicates.
+
+6. Cleaned dataset improved analysis accuracy.
+
+7. High sales do not always guarantee high profit.
